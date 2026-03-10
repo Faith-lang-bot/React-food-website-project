@@ -1,0 +1,94 @@
+.footerContainer {
+  background-color: #0f172a; /* Deep navy background */
+  color: #94a3b8; /* Light grey/blue text */
+  padding: 80px 20px 40px 20px;
+  font-family: 'Inter', sans-serif;
+}
+
+.footerWrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footerGrid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr; /* Brand column is twice as wide */
+  gap: 60px;
+  margin-bottom: 60px;
+}
+
+.footerTitle {
+  color: #ea580c; /* Your signature orange */
+  font-size: 1.8rem;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.footerDescription {
+  line-height: 1.6;
+  max-width: 300px;
+}
+
+.footerLinks h4, 
+.footerSocials h4 {
+  color: #ffffff;
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.footerLinks ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footerLinks li {
+  margin-bottom: 12px;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.footerLinks li:hover {
+  color: #ff4500;
+}
+
+.socialIcons {
+  display: flex;
+  gap: 20px;
+}
+
+.icon {
+  cursor: pointer;
+  transition: transform 0.2s, color 0.2s;
+  color: #94a3b8;
+}
+
+.icon:hover {
+  color: #ff4500;
+  transform: translateY(-3px);
+}
+
+/* Bottom Copyright Section */
+.footerCopyright {
+  border-top: 1px solid rgba(148, 163, 184, 0.1); /* Subtle divider line */
+  padding-top: 40px;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .footerGrid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    text-align: center;
+  }
+
+  .footerDescription {
+    margin: 0 auto;
+  }
+
+  .socialIcons {
+    justify-content: center;
+  }
+}

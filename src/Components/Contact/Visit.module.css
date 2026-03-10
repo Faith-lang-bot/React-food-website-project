@@ -1,0 +1,125 @@
+.visitContainer {
+  padding: 80px 20px;
+  background-color: #fcfcfc;
+  font-family: 'Inter', sans-serif;
+}
+
+.visitWrapper {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.visitHeader {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.visitTitle {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 12px;
+}
+
+.visitDescription {
+  font-size: 1.1rem;
+  color: #666;
+}
+
+/* THE TWO-COLUMN GRID */
+.visitGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+}
+
+/* LEFT COLUMN STYLES */
+.infoColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.infoItem {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.infoText h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #111;
+  margin-bottom: 6px;
+}
+
+.infoText p {
+  color: #666;
+  line-height: 1.5;
+  font-size: 1rem;
+  margin: 0;
+}
+
+/* RIGHT COLUMN (FORM) STYLES */
+.formColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.inputGroup label {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #111;
+}
+
+.inputGroup input, 
+.inputGroup textarea {
+  padding: 12px 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 1rem;
+  background-color: #fff;
+  transition: border-color 0.2s;
+}
+
+.inputGroup input:focus, 
+.inputGroup textarea:focus {
+  outline: none;
+  border-color: #ea580c;
+}
+
+.submitBtn {
+  background-color: #ea580c;
+  color: white;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-top: 8px;
+}
+
+.submitBtn:hover {
+  background-color: #d44d0b;
+}
+
+/* RESPONSIVE: Stack columns on mobile */
+@media (max-width: 850px) {
+  .visitGrid {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+  
+  .visitTitle {
+    font-size: 2.2rem;
+  }
+}

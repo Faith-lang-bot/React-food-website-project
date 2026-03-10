@@ -1,0 +1,73 @@
+.heroContainer {
+  /* Replace 'your-image-url.jpg' with your actual image path */
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+              url('https://images.unsplash.com/photo-1758648207365-df458d3e83f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxyZXN0YXVyYW50JTIwaW50ZXJpb3IlMjBlbGVnYW50JTIwZGluaW5nfGVufDF8fHx8MTc3Mjg5MjI1Nnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral');
+  background-size: cover;
+  background-position: center;
+  height: 100vh; /* Full screen height */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  font-family: 'Inter', sans-serif;
+}
+
+.heroWrapper {
+  max-width: 900px;
+  padding: 0 20px;
+}
+
+.heroTitle {
+  font-size: clamp(2.5rem, 6vw, 4.5rem); /* Responsive font sizing */
+  font-weight: 600;
+  margin-bottom: 20px;
+  letter-spacing: -1px;
+}
+
+.heroDescription {
+  font-size: 1.25rem;
+  font-weight: 300;
+  line-height: 1.6;
+  margin-bottom: 40px;
+  opacity: 0.9;
+}
+
+.heroBtns {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.primaryBtn, .secondaryBtn {
+  padding: 14px 36px;
+  border-radius: 50px; /* Makes buttons fully rounded */
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.primaryBtn {
+  background-color: #ff4500; /* Vivid orange from screenshot */
+  color: white;
+  border: none;
+}
+
+.primaryBtn:hover {
+  background-color: #e03e00;
+  transform: translateY(-2px);
+}
+
+.secondaryBtn {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(5px); /* Adds that glass effect */
+}
+
+.secondaryBtn:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-color: white;
+}

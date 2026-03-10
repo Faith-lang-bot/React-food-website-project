@@ -1,0 +1,75 @@
+.navbarSection {
+  width: 100%;
+  background-color: #ffffff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05); /* Subtle shadow from screenshot */
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+.navbar {
+  max-width: 1200px;
+  margin: 0 auto;
+  height: 80px;
+  display: flex;
+  justify-content: space-between; /* Pushes Logo left, Menu right */
+  align-items: center;
+  padding: 0 30px;
+}
+
+.navbarTitle h1 {
+  color: #ea580c; /* Your signature brand orange */
+  font-size: 1.8rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.navMenu {
+  display: flex;
+  list-style: none;
+  gap: 35px; /* Spacing between menu items */
+}
+
+.navMenu li {
+  color: #374151; /* Dark grey text from screenshot */
+  font-size: 1.05rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.navMenu li:hover {
+  color: #ea580c; /* Hover effect to match brand */
+}
+
+/* MOBILE RESPONSIVENESS */
+.navbarIcons {
+  display: none; /* Hide toggle icon on desktop */
+  cursor: pointer;
+  color: #374151;
+}
+
+@media (max-width: 768px) {
+  .navbarIcons {
+    display: block; /* Show toggle icon on mobile */
+  }
+
+  .navMenu {
+    position: absolute;
+    top: 80px;
+    left: -100%; /* Start off-screen */
+    width: 100%;
+    height: calc(100vh - 80px);
+    background-color: #ffffff;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 50px;
+    transition: 0.4s ease-in-out;
+    gap: 40px;
+  }
+
+  .navMenuOpen {
+    left: 0; /* Slide in menu when open */
+  }
+}

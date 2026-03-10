@@ -1,0 +1,107 @@
+.menuContainer {
+  padding: 80px 20px;
+  background-color: #fcfcfc;
+  font-family: 'Inter', sans-serif;
+}
+
+.menuWrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.menuHeader {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.menuTitle {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 10px;
+}
+
+.menuDescription {
+  font-size: 1.1rem;
+  color: #666;
+}
+
+/* The Grid Layout */
+.menuContent {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+}
+
+/* Individual Card Styling */
+.menuItem {
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+}
+
+.menuItem:hover {
+  transform: translateY(-5px);
+}
+
+.imageContainer {
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+}
+
+.menuImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Ensures image fills space without stretching */
+}
+
+.itemInfo {
+  padding: 20px;
+}
+
+.titlePrice {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.titlePrice h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.price {
+  color: #ea580c; /* Orange price color */
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.description {
+  color: #666;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+/* Category Tag Styling */
+.categoryTag {
+  display: inline-block;
+  background-color: #fff7ed;
+  color: #ea580c;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+/* Mobile Adjustments */
+@media (max-width: 768px) {
+  .menuTitle {
+    font-size: 2.2rem;
+  }
+}
