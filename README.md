@@ -32,10 +32,10 @@ CSS Modules
 
 💻 GitHub Repository
 
-👉 https://github.com/faith-lang-bot/savory-restaurant
+👉 https://github.com/Faith-lang-bot/React-food-website-project
 
 ⚙️ Installation
-git clone https://github.com/your-username/savory-restaurant.git
+git clone https://github.com/Faith-lang-bot/React-food-website-project.git
 cd savory-restaurant
 npm install
 npm run dev
