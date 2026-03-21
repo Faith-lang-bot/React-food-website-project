@@ -1,38 +1,46 @@
- Savory Restaurant
- 
- Overview
-A modern restaurant landing page designed to showcase menu offerings and allow users to explore and interact with the restaurant experience.
+🍽️ Savory Restaurant
+
+📌 Overview
+A modern restaurant landing page focused on delivering an engaging user experience through elegant design, intuitive navigation, and interactive UI elements.
+
+🔥 Key Highlights
+Visually engaging hero section
+Structured menu filtering system
+Smooth UI interactions
+Clean layout hierarchy
 
 🚀 Features
-🍔 Menu display with filtering
-📅 Table booking UI
-🎯 Clean and engaging landing page
-📱 Mobile responsive design
-🎨 Modern UI/UX design
+🍔 Menu filtering system
+📅 Table booking interface (UI)
+🎯 Call-to-action sections
+📱 Mobile-first responsive design
+
+🧠 What I Learned
+Designing user-focused interfaces
+Structuring landing pages for conversion
+Improving UI/UX with layout and spacing
 
 🛠️ Tech Stack
 React
 JavaScript
 CSS Modules
+📸 Preview
 
-📂 Project Structure
-src/
- ├── components/
- ├── pages/
- ├── assets/
- └── styles/
- 
-▶️ Getting Started
-git clone <your-repo-link>
+🌐 Live Demo
+
+👉 https://react-food-website-project.vercel.app/
+
+💻 GitHub Repository
+
+👉 https://github.com/faith-lang-bot/savory-restaurant
+
+⚙️ Installation
+git clone https://github.com/your-username/savory-restaurant.git
 cd savory-restaurant
 npm install
 npm run dev
 
-🌐 Live Demo
-
-View Live Demo: https://react-food-website-project.vercel.app/
-
 📌 Future Improvements
-Backend for real bookings
-Menu API integration
-User reviews section
+Backend reservation system
+API-driven menu
+Customer reviews section
