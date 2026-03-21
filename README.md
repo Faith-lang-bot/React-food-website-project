@@ -1,16 +1,38 @@
-# React + Vite
+ Savory Restaurant
+ 
+ Overview
+A modern restaurant landing page designed to showcase menu offerings and allow users to explore and interact with the restaurant experience.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🚀 Features
+🍔 Menu display with filtering
+📅 Table booking UI
+🎯 Clean and engaging landing page
+📱 Mobile responsive design
+🎨 Modern UI/UX design
 
-Currently, two official plugins are available:
+🛠️ Tech Stack
+React
+JavaScript
+CSS Modules
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+📂 Project Structure
+src/
+ ├── components/
+ ├── pages/
+ ├── assets/
+ └── styles/
+ 
+▶️ Getting Started
+git clone <your-repo-link>
+cd savory-restaurant
+npm install
+npm run dev
 
-## React Compiler
+🌐 Live Demo
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+View Live Demo: https://react-food-website-project.vercel.app/
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+📌 Future Improvements
+Backend for real bookings
+Menu API integration
+User reviews section
